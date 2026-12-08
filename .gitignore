@@ -1,0 +1,23 @@
+# C
+*.o
+*.out
+*.exe
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 大文件（超过 50MB 不要传 GitHub）
+*.iso
+*.vdi
